@@ -1,0 +1,16 @@
+name: ecdna-utils
+
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pysam
+  - numpy
+  - scipy
+  - pandas
+  - seaborn
+  - matplotlib
+  - scikit-learn
